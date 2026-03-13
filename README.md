@@ -19,4 +19,4 @@ Por ejemplo, se pueden instalar paneles solares o contratar electricidad procede
 ## Fuente
 
 Más información en:
-[Informe sobre centros de datos sostenibles](https://www.iea.org/reports/data-centres-and-data-transmission-networks)
+[Informe sobre centros de datos sostenibles](https://www.ibm.com/es-es/think/topics/green-data-center)
