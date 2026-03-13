@@ -6,7 +6,7 @@ En primer lugar, **es fundamental optimizar la eficiencia energética** de los c
 
 En segundo lugar, **la implementación de tecnologías de refrigeración avanzada**, como la refrigeración por inmersión líquida o el uso del aire exterior, puede reducir significativamente el consumo energético necesario para mantener los servidores a temperaturas adecuadas.
 
-Además, una solución clave es** alimentar los centros de datos con energías renovables** como la solar o la eólica. Muchas empresas tecnológicas están apostando por este modelo para reducir las emisiones asociadas al consumo eléctrico y hacer que sus infraestructuras digitales sean más sostenibles.
+Además, una solución clave es **alimentar los centros de datos con energías renovables** como la solar o la eólica. Muchas empresas tecnológicas están apostando por este modelo para reducir las emisiones asociadas al consumo eléctrico y hacer que sus infraestructuras digitales sean más sostenibles.
 
 Por ejemplo, se pueden instalar paneles solares o contratar electricidad procedente de parques eólicos para alimentar los servidores. Esto permite operar centros de datos a gran escala sin aumentar significativamente el impacto climático.
 
